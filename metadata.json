@@ -1,0 +1,6 @@
+{
+  "name": "INSEARCHTO — UI/UX Design Showcase",
+  "description": "UI/UX design showcase presenting exported Figma mockup frames and design specifications alongside actual Android app screenshots for INSEARCHTO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
